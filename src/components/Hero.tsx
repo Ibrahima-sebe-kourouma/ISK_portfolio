@@ -79,6 +79,14 @@ const Hero = () => {
               <Github size={20} />
               GitHub
             </a>
+            <a
+              href="/Mon_CV_fr2.pdf"
+              download="CV_Ibrahima_Sebe_Kourouma.pdf"
+              className="btn-secondary text-gray-200 px-8 py-4 rounded-full flex items-center gap-2 font-medium"
+            >
+              <Download size={20} />
+              Télécharger CV
+            </a>
              
           </div>
 
