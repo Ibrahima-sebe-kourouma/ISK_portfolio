@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink, Github, Code, Database, Smartphone, Globe, Shield, Heart, Scissors, MessageSquare } from 'lucide-react';
+import { ExternalLink, Github, Code, Database, Smartphone, Globe, Shield, Heart, Scissors, MessageSquare, Search } from 'lucide-react';
 
 const Projects = () => {
   const projects = [
@@ -82,6 +82,14 @@ const Projects = () => {
       icon: <MessageSquare size={28} />,
       category: "Web",
       color: "from-blue-500 to-cyan-600"
+    },
+    {
+      title: "Plateform de recherche d'emploi",
+      description: "Plateforme complète de recherche d'emploi avec système de filtrage avancé et gestion des candidatures.",
+      technologies: ["PHP", "JavaScript", "MySQL"],
+      icon: <Search size={28} />,
+      category: "Web",
+      color: "from-teal-500 to-green-600"
     }
   ];
 
